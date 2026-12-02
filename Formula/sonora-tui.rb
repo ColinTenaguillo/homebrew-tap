@@ -1,25 +1,25 @@
 class SonoraTui < Formula
   desc "A terminal music player for TIDAL, Spotify, Apple Music, Deezer, YouTube Music, Subsonic, Jellyfin, Plex and your own files"
   homepage "https://github.com/ColinTenaguillo/sonora-tui"
-  version "0.23.1"
+  version "0.24.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.23.1/sonora-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "5dbefd43f720c377b45bb0179bbeb70cde4fc706b418cb48f86cca68cad002a6"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.24.0/sonora-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "a9546b03e46b30affc7b3435f4239ffeae1132f7004c40005be3e3bb1ccf5e6f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.23.1/sonora-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "2ce0716304efba22900354f7547b4911776a0eb82878f5229c23b8c5d2b7feb9"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.24.0/sonora-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "a8c317aa1b8a4c6bfba01165b0f8a2a1116e0cba48d2c628cb36e51102d731e0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.23.1/sonora-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d04073c0a0cdced695c44d805c08bd5d652ad0dab3a9e69a968f9933c4d99105"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.24.0/sonora-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "56fb3469ca68eefce955027fb511b467b7502336317d52d62809af19599b714e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.23.1/sonora-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1d9eac8980aee72e7766386c6c040184d80af02cedadd29ca275283dea7134f2"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.24.0/sonora-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "43bcfc19b654ff1b62f1c500aa0a778cdc02797ad84efd67fa6b3034c2137392"
     end
   end
   license "GPL-3.0-or-later"
