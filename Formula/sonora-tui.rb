@@ -1,25 +1,25 @@
 class SonoraTui < Formula
-  desc "A terminal music player for TIDAL, Spotify, Apple Music, Deezer, YouTube Music, Subsonic, Jellyfin, Plex and your own files"
+  desc "A terminal music player for TIDAL, Spotify, Apple Music, Deezer, SoundCloud, YouTube Music, Subsonic, Jellyfin, Plex and your own files"
   homepage "https://github.com/ColinTenaguillo/sonora-tui"
-  version "0.31.0"
+  version "0.32.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.31.0/sonora-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "f79d5e157f4bf7b0b55dedf5427d7689ecb6f0f75efc61c59793d223a8da6928"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.32.0/sonora-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "fd115376c17d56fbee11f13276da9ea46076b8c611d986c94a26bd00187eb909"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.31.0/sonora-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "c3ed63400586ee78ade66350c895817e1caa4d280dfe1801bf4bbe63e1d748c9"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.32.0/sonora-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "dff0ac2b96e5fb13623f932632812cc9572c3b87b3f6701b4d7f4025d6d219b6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.31.0/sonora-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5073e1280f9231a2740439da20f14869671492d776054f65f434e50e632d8f22"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.32.0/sonora-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f60160870af76a8901c5339ca79135f18c046d9d01841d2bfb4916e4da1c6765"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.31.0/sonora-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "90bc91345fc8123cbfccca7fc233f3a440f08a535bd578657fb4058ba8d9724e"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.32.0/sonora-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "fa050abf83ea00ea436c855b8c373a8f85e79bf5a509f4b5f13d04fcc6cefafb"
     end
   end
   license "GPL-3.0-or-later"
