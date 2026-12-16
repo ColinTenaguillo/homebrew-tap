@@ -1,25 +1,25 @@
 class SonoraTui < Formula
   desc "A terminal music player for TIDAL, Spotify, Apple Music, Deezer, SoundCloud, YouTube Music, Subsonic, Jellyfin, Plex and your own files"
   homepage "https://github.com/ColinTenaguillo/sonora-tui"
-  version "0.34.3"
+  version "0.35.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.34.3/sonora-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "44cdac1da109283a884b82c9b5fd672f68625d6757df3459a275bd2de01a120f"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.35.0/sonora-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "02c45d98fc63a5dc5526ae2b57158ff65564dc8bf211aa27a532c1cb24c5a9da"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.34.3/sonora-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "890dc397ebc7fcc8d18827557f5ce8348ff46575f2d51e2671c1e7576648aa9f"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.35.0/sonora-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "c2f510f91a18cf1ac9f2e22a979bef5370a147e86dabde47c7426ce93b1a4f56"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.34.3/sonora-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "614cb1da3838e0b0c98c17cf17b758b2a5f880d51e67f92fc7b6dc097be4960d"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.35.0/sonora-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "23fa1debb2d0c207e55264c3b47c8f0cd5be1caddc2b18044d60caf6090b3ba5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.34.3/sonora-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "772cac5c9bc6a71bb8ff4df6d281337fc4c1c6234380ff26107521fe9149cf4c"
+      url "https://github.com/ColinTenaguillo/sonora-tui/releases/download/v0.35.0/sonora-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3936a2d3927579b8b45104e72e8161f394d1feb1589b9c5a289376841cdac8ee"
     end
   end
   license "GPL-3.0-or-later"
